@@ -5,7 +5,7 @@ React frontend application for the UberPrints 3D Request System, built with Vite
 ## Technology Stack
 
 - **Framework**: React 18 with TypeScript
-- **Build Tool**: Vite 5.0
+- **Build Tool**: Vite 8
 - **UI Library**: shadcn/ui (built on Radix UI)
 - **Styling**: Tailwind CSS
 - **HTTP Client**: Axios
@@ -13,7 +13,7 @@ React frontend application for the UberPrints 3D Request System, built with Vite
 
 ## Prerequisites
 
-- Node.js 20+ (LTS recommended)
+- Node.js 20.19+ or 22.12+
 - npm or yarn
 - .NET 10 SDK (for integrated builds)
 
