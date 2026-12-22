@@ -19,7 +19,7 @@ UberPrints is a 3D print request management system where users can request 3D pr
 - FFmpeg for RTSP-to-HLS video conversion (external dependency)
 
 **Frontend:**
-- Vite 5.x for fast builds and HMR
+- Vite 8.x for fast builds and HMR
 - React 18 with TypeScript
 - React Router 6 (`react-router-dom`) for routing
 - Video.js for HLS video playback

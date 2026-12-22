@@ -14,7 +14,7 @@ End-to-end tests for the UberPrints client application using Playwright.
 
 ## Prerequisites
 
-- Node.js 18+
+- Node.js 20.19+ or 22.12+
 - Docker (for Testcontainers)
 - .NET SDK; run `dotnet build` from the repo root first (setup uses `--no-build`)
 

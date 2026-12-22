@@ -6,7 +6,7 @@ echo "🎭 Setting up Playwright E2E tests for UberPrints..."
 
 # Check if Node.js is installed
 if ! command -v node &> /dev/null; then
-    echo "❌ Node.js is not installed. Please install Node.js 18 or higher."
+    echo "❌ Node.js is not installed. Please install Node.js 20.19+ or 22.12+."
     exit 1
 fi
 

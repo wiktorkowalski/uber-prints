@@ -13,7 +13,7 @@
 
 ### Frontend
 - **Framework**: React 18 with TypeScript
-- **Build Tool**: Vite 5.0
+- **Build Tool**: Vite 8
 - **UI Library**: shadcn/ui (built on Radix UI)
 - **Styling**: Tailwind CSS
 - **State Management**: React Context + useReducer
@@ -23,7 +23,7 @@
 ### Development & Deployment
 - **Containerization**: Docker
 - **Orchestration**: Docker Compose
-- **Environment**: .NET 10 SDK, Node.js 20+
+- **Environment**: .NET 10 SDK, Node.js 20.19+ or 22.12+
 - **Database Migrations**: Entity Framework Core Migrations
 
 ## Architecture Overview
@@ -347,7 +347,7 @@ Note: Frontend uses Vite proxy in development to forward `/api` requests to the 
 
 ### Technology Stack
 - **Framework**: React 18 with TypeScript 5.6
-- **Build Tool**: Vite 5.4
+- **Build Tool**: Vite 8
 - **Routing**: React Router v6
 - **UI Components**: shadcn/ui (built on Radix UI primitives)
 - **Styling**: Tailwind CSS 3.4
@@ -387,7 +387,7 @@ Note: Frontend uses Vite proxy in development to forward `/api` requests to the 
 
 ### Prerequisites
 - .NET 10 SDK
-- Node.js 20+
+- Node.js 20.19+ or 22.12+
 - PostgreSQL 18
 - Docker & Docker Compose
 

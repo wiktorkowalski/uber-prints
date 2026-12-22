@@ -48,7 +48,7 @@ A 3D print request management system where users can submit print requests with 
 
 ### Prerequisites
 - .NET 10.0 SDK
-- Node.js 18+
+- Node.js 20.19+ or 22.12+
 - PostgreSQL 18 (or Docker)
 - Discord OAuth application credentials
 - Discord bot token (for notifications)
